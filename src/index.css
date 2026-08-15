@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans antialiased selection:bg-emerald-500 selection:text-white;
+  }
+}
+
+/* Leaflet Custom Styling for Dark Modern Vector Theme */
+.leaflet-container {
+  background-color: #020617 !important;
+  font-family: inherit;
+}
+
+/* Vector SVG path rendering optimizations */
+path.leaflet-interactive {
+  shape-rendering: geometricPrecision;
+  vector-effect: non-scaling-stroke;
+  transition: fill 0.15s ease, stroke 0.15s ease, fill-opacity 0.15s ease;
+}
+
+.custom-leaflet-tooltip {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.custom-leaflet-tooltip::before {
+  display: none !important;
+}
+
+/* Crisp readable labels on map for filtered subregion / municipalities */
+.custom-muni-label {
+  background: rgba(15, 23, 42, 0.75) !important;
+  border: 1px solid rgba(51, 65, 85, 0.9) !important;
+  border-radius: 6px !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6) !important;
+  color: #f8fafc !important;
+  font-weight: 700 !important;
+  font-size: 10px !important;
+  padding: 2px 6px !important;
+  letter-spacing: 0.02em !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
+  pointer-events: none !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+.custom-muni-label::before {
+  display: none !important;
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(51, 65, 85, 0.8);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.8);
+}

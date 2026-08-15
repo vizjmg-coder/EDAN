@@ -1,0 +1,271 @@
+[
+  {
+    "name": "ORIENTE",
+    "bbox": [
+      -75.5935,
+      5.41856,
+      -74.64047,
+      6.45268
+    ],
+    "center": [
+      5.93562,
+      -75.116985
+    ],
+    "municipioCount": 23,
+    "municipios": [
+      "ABEJORRAL",
+      "ALEJANDRIA",
+      "ARGELIA",
+      "COCORNA",
+      "CONCEPCION",
+      "EL CARMEN DE VIBORAL",
+      "EL PENOL",
+      "EL RETIRO",
+      "EL SANTUARIO",
+      "GRANADA",
+      "GUARNE",
+      "GUATAPE",
+      "LA CEJA",
+      "LA UNION",
+      "MARINILLA",
+      "NARINO",
+      "RIONEGRO",
+      "SAN CARLOS",
+      "SAN FRANCISCO",
+      "SAN LUIS",
+      "SAN RAFAEL",
+      "SAN VICENTE",
+      "SONSON"
+    ]
+  },
+  {
+    "name": "OCCIDENTE",
+    "bbox": [
+      -76.61875,
+      6.09907,
+      -75.64267,
+      7.2221
+    ],
+    "center": [
+      6.660585,
+      -76.13071
+    ],
+    "municipioCount": 19,
+    "municipios": [
+      "ABRIAQUI",
+      "ANZA",
+      "ARMENIA",
+      "BURITICA",
+      "CAICEDO",
+      "CANASGORDAS",
+      "DABEIBA",
+      "EBEJICO",
+      "FRONTINO",
+      "GIRALDO",
+      "HELICONIA",
+      "LIBORINA",
+      "OLAYA",
+      "PEQUE",
+      "SABANALARGA",
+      "SAN JERONIMO",
+      "SANTA FE DE ANTIOQUIA",
+      "SOPETRAN",
+      "URAMITA"
+    ]
+  },
+  {
+    "name": "SUROESTE",
+    "bbox": [
+      -76.58217,
+      5.47986,
+      -75.47408,
+      6.59367
+    ],
+    "center": [
+      6.036765000000001,
+      -76.028125
+    ],
+    "municipioCount": 23,
+    "municipios": [
+      "AMAGA",
+      "ANDES",
+      "ANGELOPOLIS",
+      "BETANIA",
+      "BETULIA",
+      "CARAMANTA",
+      "CIUDAD BOLIVAR",
+      "CONCORDIA",
+      "FREDONIA",
+      "HISPANIA",
+      "JARDIN",
+      "JERICO",
+      "LA PINTADA",
+      "MONTEBELLO",
+      "PUEBLORRICO",
+      "SALGAR",
+      "SANTA BARBARA",
+      "TARSO",
+      "TITIRIBI",
+      "TAMESIS",
+      "URRAO",
+      "VALPARAISO",
+      "VENECIA"
+    ]
+  },
+  {
+    "name": "NORDESTE",
+    "bbox": [
+      -75.31843,
+      6.31311,
+      -74.24103,
+      7.48003
+    ],
+    "center": [
+      6.8965700000000005,
+      -74.77973
+    ],
+    "municipioCount": 10,
+    "municipios": [
+      "AMALFI",
+      "ANORI",
+      "CISNEROS",
+      "REMEDIOS",
+      "SAN ROQUE",
+      "SANTO DOMINGO",
+      "SEGOVIA",
+      "VEGACHI",
+      "YALI",
+      "YOLOMBO"
+    ]
+  },
+  {
+    "name": "NORTE",
+    "bbox": [
+      -76.38093,
+      6.38299,
+      -75.107,
+      7.61367
+    ],
+    "center": [
+      6.99833,
+      -75.743965
+    ],
+    "municipioCount": 17,
+    "municipios": [
+      "ANGOSTURA",
+      "BELMIRA",
+      "BRICENO",
+      "CAMPAMENTO",
+      "CAROLINA",
+      "DON MATÍAS",
+      "ENTRERRIOS",
+      "GOMEZ PLATA",
+      "GUADALUPE",
+      "ITUANGO",
+      "SAN ANDRES DE CUERQUIA",
+      "SAN JOSE DE LA MONTANA",
+      "SAN PEDRO DE LOS MILAGROS",
+      "SANTA ROSA DE OSOS",
+      "TOLEDO",
+      "VALDIVIA",
+      "YARUMAL"
+    ]
+  },
+  {
+    "name": "URABA",
+    "bbox": [
+      -77.12783,
+      6.16006,
+      -76.18043,
+      8.87397
+    ],
+    "center": [
+      7.517015,
+      -76.65413000000001
+    ],
+    "municipioCount": 11,
+    "municipios": [
+      "APARTADO",
+      "ARBOLETES",
+      "CAREPA",
+      "CHIGORODO",
+      "MURINDO",
+      "MUTATA",
+      "NECOCLI",
+      "SAN JUAN DE URABA",
+      "SAN PEDRO DE URABÁ",
+      "TURBO",
+      "VIGÍA DEL FUERTE"
+    ]
+  },
+  {
+    "name": "VALLE DE ABURRA",
+    "bbox": [
+      -75.71929,
+      5.97825,
+      -75.21686,
+      6.51319
+    ],
+    "center": [
+      6.24572,
+      -75.468075
+    ],
+    "municipioCount": 10,
+    "municipios": [
+      "BARBOSA",
+      "BELLO",
+      "CALDAS",
+      "COPACABANA",
+      "ENVIGADO",
+      "GIRARDOTA",
+      "ITAGUI",
+      "LA ESTRELLA",
+      "MEDELLIN",
+      "SABANETA"
+    ]
+  },
+  {
+    "name": "MAGDALENA MEDIO",
+    "bbox": [
+      -74.91895,
+      5.85917,
+      -73.88128,
+      7.29558
+    ],
+    "center": [
+      6.577375,
+      -74.400115
+    ],
+    "municipioCount": 6,
+    "municipios": [
+      "CARACOLI",
+      "MACEO",
+      "PUERTO BERRIO",
+      "PUERTO NARE",
+      "PUERTO TRIUNFO",
+      "YONDÓ"
+    ]
+  },
+  {
+    "name": "BAJO CAUCA",
+    "bbox": [
+      -75.60305,
+      7.2294,
+      -74.47488,
+      8.1802
+    ],
+    "center": [
+      7.7048,
+      -75.03896499999999
+    ],
+    "municipioCount": 6,
+    "municipios": [
+      "CAUCASIA",
+      "CACERES",
+      "EL BAGRE",
+      "NECHI",
+      "TARAZA",
+      "ZARAGOZA"
+    ]
+  }
+]

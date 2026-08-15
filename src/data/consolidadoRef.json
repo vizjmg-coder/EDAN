@@ -1,0 +1,123 @@
+{
+  "fechaCorte": "13 AGO 2026",
+  "horaCorte": "11:25 AM",
+  "items": {
+    "EDUCATIVO": {
+      "total": 406,
+      "obs": ""
+    },
+    "ESTABLECIMIENTOS_COMERCIALES": {
+      "total": 14,
+      "obs": ""
+    },
+    "TOTAL_VIVIENDAS": {
+      "total": 3351,
+      "obs": ""
+    },
+    "TOTAL_RURALES": {
+      "total": 1518,
+      "obs": ""
+    },
+    "RURAL_AFECTADAS": {
+      "total": 1326,
+      "obs": ""
+    },
+    "RURAL_PARCIAL": {
+      "total": 165,
+      "obs": ""
+    },
+    "RURAL_COLAPSADAS": {
+      "total": 27,
+      "obs": ""
+    },
+    "TOTAL_URBANAS": {
+      "total": 1833,
+      "obs": ""
+    },
+    "URBANA_AFECTADAS": {
+      "total": 1780,
+      "obs": ""
+    },
+    "URBANA_PARCIAL": {
+      "total": 47,
+      "obs": ""
+    },
+    "URBANA_COLAPSADAS": {
+      "total": 6,
+      "obs": ""
+    },
+    "INFRAESTRUCTURA_HOSPITALARIA": {
+      "total": 27,
+      "obs": ""
+    },
+    "ESCENARIOS_RELIGIOSOS": {
+      "total": 67,
+      "obs": ""
+    },
+    "ADMINISTRACION_MUNICIPAL": {
+      "total": 27,
+      "obs": ""
+    },
+    "CEMENTERIOS": {
+      "total": 9,
+      "obs": ""
+    },
+    "VIAS_PUENTES": {
+      "total": 9,
+      "obs": ""
+    },
+    "BOMBEROS": {
+      "total": 6,
+      "obs": ""
+    },
+    "HOTELES": {
+      "total": 1,
+      "obs": ""
+    },
+    "BIBLIOTECA": {
+      "total": 4,
+      "obs": ""
+    },
+    "CENTROS_CARCELARIOS": {
+      "total": 2,
+      "obs": ""
+    },
+    "SERVICIOS_PUBLICOS": {
+      "total": 13,
+      "obs": "Amaga afectacion en  abastecimiento de agua, Abejorral (dos escuelas dificultad con suminsitro de agua (Loma Parte alta y La Peña), dos afectaciones en acueductos veredales y una afectacion en servicio comunicaciones),Santa Barbara y Frontino daños en infraestructura de oficina de servicios publicos; Jerico afectacion en tanques de distribuciòn, Maceo (Acueducto la susana con afectacion en tanques), Tarso afectacion en acueducto veredal."
+    },
+    "ESCENARIOS_DEPORTIVOS": {
+      "total": 11,
+      "obs": ""
+    },
+    "CASA_DE_LA_CULTURA": {
+      "total": 35,
+      "obs": ""
+    },
+    "PLAZA_DE_MERCADO": {
+      "total": 2,
+      "obs": ""
+    },
+    "ESTACIONES_DE_POLICIA": {
+      "total": 6,
+      "obs": ""
+    },
+    "PERSONAS_LESIONADOS": {
+      "total": 19,
+      "obs": "(5)La Ceja \r\n(1) La Union\r\n(6) Marinilla\r\n(1) Caicedo\r\n(1) Cisneros\r\n(4) Salgar\r\n(1) Vigia del Fuerte"
+    },
+    "PERSONAS_FALLECIDOS": {
+      "total": 1,
+      "obs": "(1) Tamesis"
+    },
+    "MUNICIPIOS_CON_AFECTACIONES": {
+      "total": 104,
+      "obs": ""
+    },
+    "SIN_AFECTACIONES": {
+      "total": 21,
+      "obs": ""
+    }
+  },
+  "raw": []
+}
